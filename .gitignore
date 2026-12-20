@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/*
+!dataset/README.md
+
+# Model files
+*.pkl
+*.joblib
+
+# Environment variables
+.env
