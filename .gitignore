@@ -7,7 +7,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset
-dataset/*
+
 !dataset/README.md
 
 # Model files
