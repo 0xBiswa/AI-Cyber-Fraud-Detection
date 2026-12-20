@@ -16,3 +16,5 @@ dataset/*
 
 # Environment variables
 .env
+#UNNECESSARY FILES AND FOLDER
+.vscode
